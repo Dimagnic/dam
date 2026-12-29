@@ -1,0 +1,76 @@
+/* Tema cenizo claro: todas las secciones y la interfaz del panel usan grises cálidos y azul DAM. */
+:root {
+  --cenizo: #f1f3f5;
+  --cenizo-2: #e4e8ed;
+  --cenizo-3: #cdd3dc;
+  --cenizo-ink: #2a3142;
+}
+
+body { background: var(--cenizo); }
+.cab { background: rgb(241 243 245 / .94); backdrop-filter: blur(10px); border-bottom-color: var(--cenizo-3); }
+.mega, .movil { background: var(--cenizo); }
+.portada { background: linear-gradient(var(--cenizo), var(--cenizo-2)); }
+.marcas, .sectores, .proceso, .faq, .preguntas { background: var(--cenizo); }
+
+/* Las tarjetas de Líneas conservan sus fotos y su texto claro sobre el degradado. */
+.lineas { background: var(--cenizo-2); color: var(--tinta); }
+.lineas h2 { color: var(--marino); }
+.lineas .titulo p { color: var(--gris); }
+.lineas .panel { color: #fff; }
+
+.caso { background: var(--cenizo-3); color: var(--tinta); }
+.caso h2 { color: var(--marino); }
+.caso p { color: var(--cenizo-ink); }
+.caso .btn--borde { border-color: var(--marino); color: var(--marino); }
+.caso .btn--borde:hover { background: var(--marino); color: #fff; }
+
+.cotizar { background: var(--cenizo); color: var(--tinta); }
+.cotizar h2 { color: var(--marino); }
+.cotizar h2 + p { color: var(--gris); }
+.campo input, .campo select, .campo textarea { background: #fff; border-color: var(--cenizo-3); }
+.soltar { border-color: var(--cenizo-3); background: #fff; color: var(--tinta); }
+.soltar strong { color: var(--marino); }
+.soltar span { color: var(--gris); }
+.soltar.tiene-archivo { background: var(--cenizo-2); border-color: var(--azul); }
+.soltar.es-encima { background: var(--cenizo-2); border-color: var(--azul); }
+.soltar.es-encima strong { color: var(--azul); }
+
+.faq__item { border-bottom-color: var(--cenizo-3); }
+.faq__item button { color: var(--marino); }
+
+/* Botón Admin del encabezado: visible en las mismas pantallas que "Cotizar proyecto". */
+.cab__admin { display: none; white-space: nowrap; min-height: 2.5rem; }
+@media (min-width: 1200px) { .cab__admin { display: inline-flex; } }
+
+/* Leyendas: negro en negrita, con acentos rojo y azul tomados del logo. */
+:root { --negro: #1a1a1a; --rojo: #e11d2a; }
+
+label, legend, .pz-tabla th, .pz-cifra p, .pz-metodos legend, .acceso__campo label,
+.pie h2, .pz-tarjeta h2, .pz-ticket h2, .pz-tarjeta__cab h2, .pz-tarjeta h2 {
+  color: var(--negro);
+  font-weight: 700;
+}
+.pie h2, .pz-tarjeta h2, .pz-ticket h2, .acceso__cab h1 { position: relative; padding-bottom: .55rem; }
+.pie h2::after, .pz-tarjeta h2::after, .pz-ticket h2::after {
+  content: ''; position: absolute; left: 0; bottom: 0; width: 2.4rem; height: 3px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--rojo) 50%, var(--azul) 50%);
+}
+.pz-tarjeta__cab h2::after { display: none; }
+.pz-tabla th { color: var(--negro); }
+.pz-tag--boton, .pz-tag { font-weight: 700; }
+.pz-tag--alerta { color: var(--rojo); background: #fde7e8; }
+.pz-tag--pendiente { color: #1f3f8f; background: #e4ecfb; }
+.pz-tabla td strong, .pz-lista b, .pz-lista li b { color: var(--negro); }
+.acceso__error { color: var(--rojo); }
+.acceso__campo label { color: var(--negro); }
+
+/* Paleta del logo en la página: negro, rojo y azul. Rojo en algunas leyendas. */
+.pz-banda { background: #fde7e8; color: #8f1d17; }
+.pz-cifra p { color: var(--rojo); font-weight: 700; }
+.acceso__sub { color: var(--rojo); font-weight: 600; }
+.pie__asistente p { color: var(--rojo); font-weight: 600; }
+.pz-nota { color: var(--rojo); }
+
+/* Aviso superior del CMS: negro en negrita con franja roja y azul. */
+.aviso-sitio { background: #fff; color: var(--negro); font-weight: 700; text-align: center; padding: .55rem 1rem; font-size: .95rem; border-bottom: 3px solid transparent; border-image: linear-gradient(90deg, var(--rojo) 50%, var(--azul) 50%) 1; }
+.aviso-sitio p { margin: 0; }
